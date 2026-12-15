@@ -1,0 +1,8 @@
+# This repository is the public page for Block Okay: the README and its pictures, nothing else.
+# The game's source, the Gemini sheets, the tools and the APKs stay on this PC and are never pushed.
+# The APK goes up as a file on a GitHub Release (release/BlockOkay-<version>.apk).
+# The release key lives outside this folder, in D:\BLOCK-OKAY-KEYSTORE.
+/*
+!/.gitignore
+!/README.md
+!/docs/
