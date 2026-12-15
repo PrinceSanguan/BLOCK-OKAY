@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/PrinceSanguan/BLOCK-OKAY/releases/latest"><img src="https://img.shields.io/badge/Download-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android"></a>
   <img src="https://img.shields.io/badge/Price-Free-FFD84D?style=for-the-badge&labelColor=1B1F5E" alt="Free">
-  <img src="https://img.shields.io/badge/Internet-Not_needed-5FE1FF?style=for-the-badge&labelColor=1B1F5E" alt="No internet needed">
+  <img src="https://img.shields.io/badge/Plays-Offline-5FE1FF?style=for-the-badge&labelColor=1B1F5E" alt="Plays offline">
   <img src="https://img.shields.io/badge/Ads-None-FF8FC7?style=for-the-badge&labelColor=1B1F5E" alt="No ads">
 </p>
 
@@ -90,8 +90,9 @@ Every level was tuned with a computer player that played it again and again, so 
 | ⭐ **Gold blocks** | Now and then a piece comes in gold. Every gold block you clear is worth 10 more points. |
 | 🎨 **Themes to unlock** | Three block styles (Classic; Jelly after level 5; Crystal after level 12) and six backgrounds (Campus, Sunset, Ocean, Candy, Galaxy and Campus Night) that open as you clear levels. |
 | 💾 **Pick up where you left off** | Leave in the middle of a level and **CONTINUE** brings you back to the same board. |
+| 🔄 **Updates by itself** | When a new version is out, the home screen tells you. Tap **DOWNLOAD** and the game installs it for you. Your levels and themes stay. |
 | 🔊 **Sound your way** | Sound effects, music and vibration, each with its own switch in Settings. |
-| 📴 **Offline, no ads** | Block Okay has no internet access at all, so there are no ads, no account and no tracking. About 9 MB. |
+| 📴 **Offline, no ads** | Plays fully offline. It goes online only to ask GitHub whether there is a new version of Block Okay. No ads, no account, no tracking. About 9 MB. |
 
 ## Install
 
@@ -102,7 +103,7 @@ Every level was tuned with a computer player that played it again and again, so 
 3. If **Google Play Protect** shows a warning, tap **More details → Install anyway**.
 4. **Open Block Okay** and tap **PLAY**.
 
-Have an older version? Install the new one over it. **Your levels and themes stay.**
+After that, Block Okay tells you when a new version is out and installs it for you. **Your levels and themes stay.**
 
 ### Will it run on my device?
 
@@ -124,13 +125,13 @@ Yes. Download it, install it and play. There is nothing to buy and there are no 
 <details>
 <summary><b>Is it safe to install?</b></summary>
 <br>
-Yes. The only permission Block Okay asks for is vibration. It has no internet permission, so it cannot send anything anywhere, and it never asks for your contacts, location, camera, microphone or files. Your progress is saved on your phone only. The game opens your browser only when you tap a prize button: <b>DOWNLOAD</b> after level 15 and <b>CLAIM</b> after level 25.
+Yes. Block Okay uses vibration, the internet only to ask GitHub whether there is a new version of Block Okay (and to download it when you tap <b>DOWNLOAD</b>), and your OK to install its own updates. It sends nothing about you anywhere, and it never asks for your contacts, location, camera, microphone or files. Your progress is saved on your phone only. Every update is checked before it is installed: it must be Block Okay, newer, and signed with the same key as the game on your phone. The game opens your browser only when you tap a prize button: <b>DOWNLOAD</b> after level 15 and <b>CLAIM</b> after level 25.
 </details>
 
 <details>
 <summary><b>Does it need internet?</b></summary>
 <br>
-No. You need it only to download the game. After that it plays fully offline. The prize buttons open a web page, so they need internet when you tap them.
+No. You need it only to download the game. After that it plays fully offline. When you open it with internet, it checks for a new version; offline, it simply skips that. The prize buttons open a web page, so they need internet when you tap them.
 </details>
 
 <details>
@@ -143,6 +144,12 @@ Tap <b>More details → Install anyway</b>. Android shows this for apps installe
 <summary><b>How do I claim the level 25 prize?</b></summary>
 <br>
 Beat level 25 and the prize screen shows your claim code. Tap <b>CLAIM</b>: the code is copied and our <a href="https://www.facebook.com/studentwebsolutions">Facebook page</a> opens. Paste the code in a message to us. The first 3 players who send a valid code each get a free app, made for them by Student Web Solutions. Closed the prize screen? Tap the gift on the home screen to see your code again.
+</details>
+
+<details>
+<summary><b>How do I update?</b></summary>
+<br>
+Block Okay tells you on the home screen when a new version is out. Tap <b>DOWNLOAD</b>, then <b>Update</b> when Android asks. The first time, Android asks you to let Block Okay install updates: turn on <b>Allow from this source</b> and go back. The game closes for a moment to update; open it again after. Put it off with <b>OK</b>? The update waits in <b>Settings</b>. You can also download the newer <code>.apk</code> from <a href="https://github.com/PrinceSanguan/BLOCK-OKAY/releases">Releases</a> and install it over the old one.
 </details>
 
 <details>
